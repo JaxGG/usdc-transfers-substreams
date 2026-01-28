@@ -2,7 +2,7 @@ specVersion: v0.1.0
 package:
   name: usdc-transfers-substreams
   version: v0.1.0
-  url: https://github.com/username/substreams-bnb
+  url: https://github.com/JaxGG/usdc-transfers-substreams
   description: Substreams module for substreams on BNB Smart Chain Mainnet
 
 protobuf:
