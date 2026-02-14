@@ -2,12 +2,17 @@ syntax = "proto3";
 
 package mydata.v1;
 
-message Log {
-  bytes address = 1;
-  repeated bytes topics = 2;
-  bytes data = 3;
+message Transfer {
+  string from = 1;
+  string to = 2;
+  string amount = 3;
+  string tx_hash = 4;
+  uint64 block_number = 5;
+  uint64 log_index = 6;
+  string from_balance = 7;
+  string to_balance = 8;
 }
 
 message MyData {
-  repeated Log logs = 1;
+  repeated Transfer transfers = 1;
 }
